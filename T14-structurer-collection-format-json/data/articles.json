@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "titre": "Découvrir JSON",
+        "contenu": "Apprendre le format JSON",
+        "image": "article-example.png",
+        "date_creation": "2026-02-14",
+        "categorie_libelle": "Développement",
+        "categorie_couleur": "bleu"
+    },
+    {
+        "id": 2,
+        "titre": "Maîtriser CSS",
+        "contenu": "Apprendre CSS",
+        "image": "article-example.png",
+        "date_creation": "2026-02-10",
+        "categorie_libelle": "Design UI/UX",
+        "categorie_couleur": "rose"
+    }
+]
